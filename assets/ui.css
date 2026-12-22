@@ -39,6 +39,9 @@
 
 html {
     scroll-behavior: smooth;
+    /* dark canvas so overscroll/bounce at the page edges never shows white */
+    background-color: #050916;
+    color-scheme: dark;
 }
 
 body {
@@ -50,6 +53,8 @@ body {
         radial-gradient(700px 420px at 80% 20%, rgba(51, 214, 194, 0.14), transparent 55%),
         radial-gradient(620px 520px at 60% 85%, rgba(255, 210, 122, 0.10), transparent 60%),
         linear-gradient(180deg, #071022 0%, #050916 100%);
+    background-color: #050916;
+    min-height: 100vh;
 }
 
 /* persisted font scaling */
